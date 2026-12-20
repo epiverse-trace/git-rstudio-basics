@@ -26,15 +26,15 @@ Imagine you have 3 co-authors. How would you manage the changes and comments the
 
 If you use Google Docs, you can have access to the history of changes, and also identify how made those changes.
 
-![](fig/googledocs-collab.png)
+![](fig/googledocs-collab.png){alt="Google Docs version history links three contributors to their edits in version 7 using matching highlights in the document."}
 
 For __plain-text__ files, you can use GitHub to see the changes made per commit. In the left side or in color red are the deletions and in the right side or in color green the additions.
 
-![](fig/github-collab-10.png)
+![](fig/github-collab-10.png){alt="GitHub compares old and new lines side by side. On line 37, the new version inserts “related” before “data analysis”."}
 
 Additionally, in GitHub you can use the option `Blame` to read the authors of changes per line. In this way, you can also read any related comment regarding why an specific line was edited.
 
-![](fig/github-collab-11.png)
+![](fig/github-collab-11.png){alt="GitHub Blame pairs each block of lines in case-when.R with the author, age and message of the last commit that changed it."}
 
 All of these is possible with a _collaboration workflow_ between contributors using Git and GitHub!
 
@@ -343,21 +343,21 @@ What are some of the benefits of using version control, Git and GitHub?
 
 Now your work will be visible online on GitHub. Your profile page introduce you to other contributors on GitHub:
 
-![](fig/github-create-00.png)
+![](fig/github-create-00.png){alt="A profile README appears beside the avatar, above Popular repositories. The pencil icon edits the introduction."}
 
 ::::::::::::::::: solution
 
 To create this, go to the [GitHub Home page](https://github.com/), identify the section called __Introduce yourself with a profile README__. Click on `Create`:
 
-![](fig/github-create-01.png)
+![](fig/github-create-01.png){alt="Choose Create in the profile README panel on the right. The left panel creates a regular repository."}
 
 Edit the lines in the template file. Then click on `Commit changes...`
 
-![](fig/github-create-02.png)
+![](fig/github-create-02.png){alt="The README.md editor shows a notice that this file will appear on the profile. Preview and Commit changes are available."}
 
 To edit this in a local repository, clone it following the steps you learned!
 
-![](fig/github-create-03.png)
+![](fig/github-create-03.png){alt="In the Code menu, Local and HTTPS are selected. The copy button is beside the clone URL."}
 
 ::::::::::::::::::::::::::
 
