@@ -703,7 +703,7 @@ To https://github.com/vlad/cases.git
 
 On GitHub, we get a notification to Create a **Pull Request**:
 
-![](fig/github-branch-pullrequest.png)
+![](fig/github-branch-pullrequest.png){alt="A banner reports recent pushes to newbranch and offers Compare & pull request."}
 
 In your local repository, you can leave your work parked for a while on that branch. To return to `main` (or to any other branch), you can use the same command to **switch** between branches:
 

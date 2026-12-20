@@ -47,11 +47,11 @@ our computer, we choose the option "Existing Directory":
 
 For a new directory, [follow the steps in this section about "Versioning new work"](https://nceas.github.io/oss-lessons/version-control/4-getting-started-with-git-in-RStudio.html#versioning_new_work).
 
-![](fig/git-rstudio-init-02.png)
+![](fig/git-rstudio-init-02.png){alt="In the New Project Wizard, choose New Directory, then New Project. Enter a directory name and select Create a git repository."}
 
 To clone a remote repository from RStudio, follow these steps:
 
-![](fig/git-rstudio-init-03.png)
+![](fig/git-rstudio-init-03.png){alt="Choose Version Control, then Git. Enter the repository URL, project directory name and parent directory in Clone Git Repository."}
 
 :::::::::::::::::::::::::::::::::::::::::  callout
 
@@ -98,7 +98,7 @@ to accept the Xcode license if you are using macOS.
 Next, RStudio will ask which existing directory we want to use. Click
 "Browse..." and navigate to the correct directory, then click "Create Project":
 
-![](fig/RStudio_screenshot_navigateexisting.png)
+![](fig/RStudio_screenshot_navigateexisting.png){alt="In Create Project from Existing Directory, Browse selects the planets folder as the project working directory."}
 
 <!--## git init-->
 
@@ -113,7 +113,7 @@ To edit the existing files in the repository, we can click on them in the
 "Files" panel on the lower right. Now let's add some additional information
 about Pluto:
 
-![](fig/RStudio_screenshot_editfiles.png)
+![](fig/RStudio_screenshot_editfiles.png){alt="The Files pane lists pluto.txt. The editor shows a new second line and an asterisk marking unsaved changes."}
 
 <!--## git commit-->
 
@@ -124,7 +124,7 @@ by clicking on "Commit..." in the Git menu:
 
 You can also use the buttons from the Git tab, usually in the upper right pane:
 
-![](fig/git-rstudio-git-tab-01.png)
+![](fig/git-rstudio-git-tab-01.png){alt="The Git tab shows branch main and an empty file list with Staged, Status and Path columns."}
 
 <!--## git diff-->
 
@@ -135,7 +135,7 @@ the current status of each file. Clicking on a file shows information about
 changes in the lower panel (using output of `git diff`). Once everything is the
 way we want it, we click "Commit":
 
-![](fig/RStudio_screenshot_review.png)
+![](fig/RStudio_screenshot_review.png){alt="Review Changes shows pluto.txt staged with one added line. The project file is unstaged and a commit message is ready."}
 
 <!--## git push-->
 
@@ -161,7 +161,7 @@ terminal to the repository and enter the command: `git push -u origin main`. The
 If we click on "History", we can see a graphical version of what `git log`
 would tell us:
 
-![](fig/RStudio_screenshot_viewhistory.png)
+![](fig/RStudio_screenshot_viewhistory.png){alt="The History tab lists five commits. Selecting one reveals which lines it added to pluto.txt in the lower pane."}
 
 <!--## .gitignore-->
 
@@ -185,21 +185,21 @@ files and directories.
 
 In the `RStudio: Review changes` window, you can also open the `.gitignore` files from the `Ignore` button. You can use the `Revert` button to do a `git checkout HEAD`, i.e., to undo changes not yet on staging area by restoring the local repository (last commit).
 
-![](fig/git-rstudio-review-window.png)
+![](fig/git-rstudio-review-window.png){alt="The Review Changes window has a file list, a commit message box and an empty diff pane with Unstaged selected."}
 
 ## Create a branch
 
 In the Git tab, in the right hand side you will find the name of your current branch (e.g., `main`). Use the button in its left hand side to create a branch.
 
-![](fig/pane-git-02.png)
+![](fig/pane-git-02.png){alt="The New Branch icon is immediately left of the current branch name, main, in the Git toolbar."}
 
 You can call it `feature-branch`:
 
-![](fig/github-12.png)
+![](fig/github-12.png){alt="The New Branch dialog names the branch feature-branch, sets the remote to origin and selects Sync branch with remote."}
 
 You are able to switch between different branches using the menu displayed when you click in the branch name:
 
-![](fig/github-13.png)
+![](fig/github-13.png){alt="The branch menu lists feature-branch and main both locally and on origin. The current branch is feature-branch."}
 
 Git is a Version control software optimized for plain-text files. This can register non-linear changes.
 

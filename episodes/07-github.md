@@ -378,7 +378,7 @@ In this episode we learned about creating a remote repository on GitHub, but whe
 
 Click in the **Add README** option.
 
-![](fig/readme-github-01.png)
+![](fig/readme-github-01.png){alt="On the repository page, the README tab offers an Add a README button."}
 
 Copy and paste this minimal template of a `README.md` file:
 
